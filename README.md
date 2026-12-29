@@ -110,5 +110,10 @@ Accuracy points come in steps, so a partial solution still earns points. Level 2
 Working code you understand beats clever code you can't explain. Good luck.
 
 ## Your notes
+# AI Usage Disclosure
 
-_Write here._
+I used ChatGPT as an AI assistance tool during this assignment. It helped me understand the assignment requirements, explore different approaches for text classification, understand machine learning concepts, and troubleshoot coding errors.
+
+I also used AI assistance to understand model evaluation results and improve parts of the implementation and documentation.
+
+I personally ran the code, tested the implementation, checked the outputs, and reviewed the results. I used the AI assistance as a learning and debugging aid rather than relying on it blindly.
