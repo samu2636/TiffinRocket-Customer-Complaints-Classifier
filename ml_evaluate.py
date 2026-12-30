@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.metrics import accuracy_score, classification_report
 
-from reviews.classifier import load_reviews,classify
+from reviews.classifier import load_reviews, find_theme, find_sentiment
 
 
 # Load the dataset
@@ -72,7 +72,14 @@ sentiment_model.fit(X_train, y_sent_train)
 theme_predictions = theme_model.predict(X_test)
 sentiment_predictions = sentiment_model.predict(X_test)
 # Evaluate keyword-based classifier on the same test data
-keyword_predictions = classify(X_test)
+# Evaluate keyword-based classifier on the same test data
+keyword_predictions = [
+    {
+        "theme": find_theme(text),
+        "sentiment": find_sentiment(text)
+    }
+    for text in X_test
+]
 
 keyword_theme_accuracy = accuracy_score(
     y_theme_test,
